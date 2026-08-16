@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # گزارش نهایی پروژه Sptfy (Melora)
 
 ## ۱. مقدمه
@@ -514,3 +516,4 @@ class PaymentService:
 ---
 
 
+</div>
